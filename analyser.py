@@ -8,6 +8,9 @@ def attempts(file, data, counter):
             counter = counter + 1
     return data, counter
 
-var1, var2 = attempts(file,data,counter)
+fail_lines, count = attempts(file,data,counter)
 
-print(var1,var2)
+with open("test_results.txt", "w") as myfile:
+    for line in fail_lines:
+        myfile.write(line + "\n")
+    myfile.write("Failed attempts: " + str(count) + "\n")

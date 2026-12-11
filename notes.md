@@ -6,6 +6,7 @@ Start Date: 11/12/26
 How to Watch Bots Try to Break Into Your Server on Linux by Sabit (Medium)
 
 ## Help from:
-W3 Schools python
+W3 Schools Python
+Stack Overflow
 
 ## log:
