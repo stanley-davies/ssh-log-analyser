@@ -1,0 +1,5 @@
+*.log
+!test_data.txt
+!test_results.txt
+.env
+__pycache__/
